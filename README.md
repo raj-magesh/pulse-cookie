@@ -27,4 +27,4 @@ You will need to install [Qt WebEngine](https://doc.qt.io/qt-6/qtwebengine-index
 
 ### This script
 
-This is a standard Python package that can be installed using `pip`, perhaps directly from this repository as `pip install <url-of-this-repo>`.
+This is a standard Python package that can be installed using `pip`, either from PyPI (`pip install pulse-cookie`) or directly from this repository as `pip install <url-of-this-repo>`.
